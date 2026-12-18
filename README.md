@@ -46,7 +46,7 @@ Inspection history, road tax and the full check can take up to about 60 seconds;
 
 ## Compatibility
 
-Built with `@n8n/node-cli` 1.7 and tested on n8n 1.x.
+Built with `@n8n/node-cli` 1.7 for n8n 1.x.
 
 ## Resources
 

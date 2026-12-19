@@ -1,6 +1,6 @@
 {
   "name": "n8n-nodes-evita-multe",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "n8n node for Italian vehicle data by license plate: motor insurance (RCA), inspection history with mileage, Euro class, road tax, and technical data by VIN. Evita Multe API.",
   "license": "MIT",
   "homepage": "https://evita-multe.it/en/italian-license-plate-api",
